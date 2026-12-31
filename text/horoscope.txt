@@ -1,0 +1,91 @@
+# Western horoscope: OFFSET|text. The 3-byte header is kept. Box about 29 letters wide; pages are split automatically.
+2D000|The Sun influences your money luck, so it should be pretty good. You'll use money well, enjoy yourself and still save some. Your money luck may even bring you power.
+2D068|You mind the details and, using a little money wisely, you build up your fortune bit by bit. You're a clever one!
+2D0B2|{N} gets on well with people and finds money luck through relationships. Someone of the opposite sex will also turn up to help you.
+2D0F2|You really want to be rich! You have an almost abnormal passion for making money. With effort and talent you may gain quite a fortune, but one small mistake could lose you the lot.
+2D172|The best money luck of all! You may even get a sudden windfall, such as an inheritance. And with such luck come chances to get ahead. Nothing but good things! Even in the worst of times you'll never be short of money. Lucky you!
+2D1E5|Hang in there. That's all I can say. You don't waste money, you save and you work as hard as you can, but the money just won't pile up. A life of barely making ends meet. But don't give up! Take your time, little by little.
+2D260|{N}'s money luck can't be predicted. Just when an idea or an invention has suddenly made you a fortune, you suddenly lose it all through something you never imagined.
+2D2B8|You have no money sense at all! You know nothing of economics and you're bad at managing. All you can do now is pray.
+2D2FE|You'll do anything to make money, and the stars say you'll leave a huge fortune. But if you earn it by doing wrong, I think it will come back to you one day. Better to be honest and work steadily.
+2D380|Like the phases of the Moon, your money luck is always changing. Even so, friends and acquaintances may help you out. But if you lean on your friends too much, you may end up with none!
+2D400|You won't suddenly fall seriously ill, but you do catch colds and feel the chill easily. Why not toughen up your body a little? You'll be healthier!
+2D453|You look frail, but inside you're incredibly tough. But if you think you're fine and overdo it, the tiredness will build up and you may collapse...
+2D4AE|{N} may be slim when young, but the stars say you'll put on weight with age. A bit of a shock. You also seem prone to hurting your back. And I don't mean anything funny by that!
+2D516|{N}'s health: thin, and often ill since childhood. But there are people who take very, very good care of themselves and live long lives. Eat plenty of good food and live long!
+2D57C|Your health is fairly normal. But now and then you may catch some unusual illness. Perhaps it's because Uranus, the planet that rules {N}'s health, stands for heredity.
+2D5E0|You're not that strong, and your mood can make you ill. Some people get sick if they stay shut up in gloomy places. So {N} would be healthier living in the country!
+2D800|{N} was born with a burning spirit and vitality. You're a bundle of energy! Even if you get a bit tired, a short rest brings you back: you have a strong body. But don't overdo it, or you'll get ill! If you have a fever or a headache, your body is showing you a red light. When that happens, be sure to rest!
+2D8CB|You're normally fit and well, but once you fall ill it's hard to shake it off. You do have the stamina. You may also get ill from not letting out your everyday stress.
+2D93F|The stars say {N} isn't healthy enough to boast about. If anything, you strongly tend to fall ill from mental fatigue!
+2D999|You fall ill easily! The stars say you're most likely to have a serious illness as a child. But they also say you recover fast. It's partly a matter of attitude. Better than not recovering! For example, a trip to a hot spring often cures you in no time.
+2DA46|Outstanding vitality and energy! Small things don't bother you: you have an iron constitution. But don't smoke or drink too much.
+2DA94|{N} isn't sickly, but does tend to fall ill. Some people never feel quite right. You seem to be a bit too nervous. Try sunbathing now and then!
+2DB14|{N} will do anything to reach a goal! You can chat away with a smile even with someone you can't stand... You have a strange talent. But when you feel down, you become a real coward.
+2DB8D|{N} is keen on everything and values relationships. You'll make lots of friends!
+2DC00|You're cool-headed and see things objectively. And you have an outstanding talent for making money! There's always one around. People who never miss a trick.
+2DC54|You're pleasant and kind-hearted. You'll be popular with both sexes. But when you feel down, you get nervous and imagine nothing but bad things.
+2DCB6|The stars say {N} is clever and loves to study. Is that right? At least you must like reading books. But if you feel down and lose your human side, you may do unthinkable things. And if it gets worse, you'll end up hating people!
+2DD55|{N}'s feelings go up and down wildly, as if you lived by instinct alone. But you're always chasing dreams and, at worst, they could ruin you. Why not get some experience of the real world?
+2DDC3|Quiet and serious! You understand the sorrow and pain of others. But perhaps you're a bit too timid...
+2DE07|You're big-hearted and value your friends. You should have plenty of good ones. But when you stumble a little, you turn fickle and wilful, and may let good luck slip away.
+2DE63|One moment timid, the next bold: your emotions change quickly. In good times you look lively and attract the opposite sex, but in bad times people think you're selfish!
+2DECF|Clever, perceptive and pleasant too. You seem calm, but you heat up easily and have the nerve to do something amazing all of a sudden.
+2DF29|{N} is sharp and also a bit stubborn: someone you can rely on. But take care not to be too stubborn!
+2DF78|You're the most romantic of all! You're good at getting on with others, and popular with both sexes!
+2E000|You understand the sorrow and pain of others, and you try with passion to do something for the world. The stars say you have guts and don't give up easily.
+2E062|{N} is active, cheerful and quick-witted. And as you're so pleasant, you'll make lots of friends!
+2E0A6|{N} has a fiery drive that others can't match. You're brave and patient too. But if you get carried away, you may go too far and wreck everything!
+2E10F|{N} has great strength to succeed in life. You're also kind, gentle and well liked. But when your bad side shows, you turn arrogant and selfish. Your friends will hate you!
+2E189|{N} is full of feeling and wins people's love wherever you go. You're a great team player and could do well in all sorts of places!
+2E1EA|{N} wants to try everything and loves new things. And you have the talent to do anything well. Amazing! But your weak point is that you soon get bored.
+2E245|Passionate and stubborn! You have courage and drive. What's more, you're very loving, and some of you are a big hit with the opposite sex. How about you, {N}?
+2E298|{N} is cheerful and honest, and has the energy to chase your dreams! You're also soft-hearted and full of human warmth. But when your bad side shows, you may become selfish.
+2E312|{N} will do anything to reach a goal! You can chat away with a smile even with someone you can't stand... You have a strange talent. But when you feel down, you become a real coward.
+2E38B|{N} is keen on everything and values relationships. You'll make lots of friends!
+2E400|{N} is sharp and likes to think things over! They say you have a talent for making up and writing stories. But if you look at everything too logically, you may hurt others. Be careful!
+2E47E|You're strong inside, but you don't show it: a quiet type. So {N} may look meek, but is really someone you can rely on!
+2E4CE|{N} has the willpower to attract people and lead them. And however hard things get, you're strong enough to start again all alone. But when you start showing off, there's no stopping you. Take great care!
+2E54D|{N} has a dignified air and is serious! You have a firm will and aren't swept away by your feelings!
+2E590|{N} is lively, brave and full of fight, and also has a talent for making schemes. In short, you're cunning! Never use it for anything bad! If you use it for good, that talent will get you neatly through life, even when trouble comes!
+2E651|{N} likes to think in quiet places! You also seem to be a bit too nervous.
+2E69E|Under the influence of Saturn, {N} is steady, reliable and able to do anything alone. You're good at managing too! If you're going to marry, it should be someone like this.
+2E702|{N} is active and also has an intellectual side: a fairly well-balanced person.
+2E734|{N} is loving and kind, with a gentle air. You can understand how others feel. But when your bad side shows, others tend to influence you and sweep you along. Know your own mind!
+2E800|You're strong-willed and always raring to go: touch you and get burnt! I won't say you're all like this, but you get a double dose of the power of Mars, so you may be cold and tend to pick on the weak.
+2E87F|{N} can be reckless, but thanks to the power of the Sun you also have a bright, calm air. Everyone trusts you and relies on you! You're a very serious person.
+2E8F3|{N} keeps burning passion inside. But you're also kind and understanding. Always be lively. Then people will like you and you'll soon make friends!
+2E961|You're gentle and considerate, and popular with the opposite sex. And they say you have artistic talent too! I envy you.
+2E9A4|{N} is charming and also has a sharp intuition: a friendly sort. You give others such a good feeling that they come to you even when you say nothing.
+2EA08|Serious, honest and ever so kind, but you do like to think. You're often lost in thought. It's fine to be calm, but not so gloomy!
+2EA64|{N} is sharp and a good judge of people. You're quite big-hearted, but also sure of yourself. A little praise and you're over the moon, never mind who's around.
+2EAD0|Clever, intuitive and pleasant too. You seem calm, but you heat up easily and have the nerve to do something amazing all of a sudden.
+2EB2B|{N} is sharp and also a bit stubborn: someone you can rely on. But take care not to be too stubborn!
+2EB7A|You're the most romantic of all! You're good at getting on with others, and popular with both sexes!
+2EC00|A romantic who cares about the mood. That's {N}. You like to spend time with women in rather fancy places. You're a bit of a flirt, but you'd never wreck your life over it.
+2EC6C|Once you fall for a woman, you love her madly. But if she betrays you, you burn for revenge. {N}, you're scary! In bed, too, you're forceful and wild.
+2ECCA|{N} also seems to be a difficult one. You're so vigorous that one woman isn't enough, and you end up with a mistress!
+2ED08|{N} dislikes a loose love life. So you're not one to look for a partner just for fun. The stars say you'll live happily with your beloved wife into old age.
+2ED6D|{N} isn't very interested in sex itself. You care more about what a woman is like inside, and you don't make a move at once. You value platonic love: love of the spirit, of feelings.
+2EDEE|That's risky. You must know your own mind. {N}, you don't control your urges and easily fall into dangerous things like affairs. Watch out for mistakes over drink or women!
+2EE9E|Under the influence of Saturn, {N} is steady, reliable and able to do anything alone. You're good at managing too! If you're going to marry, it should be someone like this.
+2EF04|{N} is active and also has an intellectual side: a fairly well-balanced person.
+2EF36|{N} is loving and kind, with a gentle air. You can understand how others feel. But when your bad side shows, others tend to influence you and sweep you along. Know your own mind!
+2F000|{N} is very aggressive and impulsive! If you like a woman, you chase her to the end, and as one is never enough, you're soon after another. What they call a lady-killer. Frankly, you're the worst.
+2F090|{N} is ruled by Venus and seems very jealous. You soon suspect your partner of cheating and get angry. You also send gifts to beautiful women to win them over. As you get older you grow greedier, and may even keep a mistress.
+2F126|{N}, you tend to be nervous about sex. You're interested in women, but you're not sure of yourself and small things hurt you. Then again, when the same old thing no longer excites you, you may pick up odd habits. Watch out!
+2F1B1|{N} seems to be a serious man. You don't talk lightly about sex, and if your first time goes well, your marriage will be full of joy. You're the kind who will always love his wife's womanly ways.
+2F21C|{N}, frankly, you're a playboy! You go from woman to woman and see sex as nothing but fun. Women of the world, don't fall for a man like {N}!
+2F286|{N} is serious to a fault. You're always like a child, and even if a woman tries to seduce you, you just get hurt. Once married, you're devoted to your wife. You never would cheat, and never could.
+2F400|{N}'s love is ruled by Venus. You're calm and gentle, and can have a steady relationship. You don't suddenly flare up or go cold. Peace is the greatest happiness, and that's very good luck. But {N} has one small problem: you fall at once for a good-looking man with class. In short, you go for looks!
+2F4BE|{N}'s star of love is Pluto! You love so seriously it's scary. You give your partner your all! But you want the same in return. How serious! Though, come to think of it, isn't it a little gloomy?
+2F52E|{N}'s star of love is Jupiter. You're active, and what suits you best is a lively love out of doors. You have so much energy that you can't love in secret. You're cheerful and really stand out!
+2F5A6|{N}'s love is ruled by Saturn. You're serious and very loving! But the influence of Saturn makes a cold first impression and keeps others away. I think you're losing out. You're bad at showing your love... and yet you so want to be cuddled!
+2F649|{N}'s love is ruled by Uranus, so with men you tend to feel more friendship than love. You could say you're easy-going. First, try to make lots of male friends. I'm sure that among them you'll find someone who truly understands you.
+2F6F1|{N}'s star of love is Neptune! You're soft-hearted and seem easy to tempt. As soon as you like someone a little, you're swept away by your feelings and give your all. It's a bit dangerous! Grow up a little and learn to judge people!
+2F800|Mars, the star of war, rules your love, so you're very forward and bold! You don't so much pine for love as jump into it out of sheer curiosity. The stars also say you fall in love at first sight. Take care! Don't fall for some odd man!
+2F8A5|Your luck in love is ruled by Venus, the famous star of love! The stars say you like luxury a bit more than others. Ring any bells? Feelings matter, but you want gifts too!! That's not a bad thing, but won't it be hard to find someone who can satisfy you?
+2F95F|{N}'s love is ruled by Mercury, the star of the mind. So you tend to take love lightly, like a game: enjoying stylish chats, going out to all sorts of places... Just like friends! But there's one problem. You're so easy-going that you could well date several people at once.
+2FA23|{N}'s love is ruled by the Moon, so you love like a mother. In a word: devoted! And you're emotional too. If you're ignored or treated coldly, you get depressed. In short, you love to be spoiled! A fatherly type would suit you.
+2FAC6|{N}'s love is ruled by the Sun. A little masculine and shining like the Sun, for you it isn't love without glamour! While you're cherished, you're the sweetest girlfriend! But if you're ignored, you strike back as if all the Sun's energy had exploded!
+2FB7D|{N}'s star of love is Mercury. Your love is sincere and serious. But you're a bit too fussy, and your one flaw is arguing everything out. You're terribly timid in love and yet, somehow, you get fooled by some odd man.

@@ -1,0 +1,64 @@
+# Palmistry, results. OFFSET|text. The original 3-byte header is kept. Box 13 letters wide; pages are split automatically.
+24000|{N} is the type who, once in love, gives up everything for it. Falling in love with someone like this must be wonderful! ♥
+24043|You're stubborn, selfish and hard to please. But really you're lonely, you care too much what people think and you just can't show your feelings.
+24091|You're not good with words and seem a bit timid. But be brave and tell them clearly how you feel! There's no other way.
+240D4|You're tenacious, plucky and tough, and that's fine. But it says you bow and scrape to your betters, and are strict and fussy with those below. Your character seems a little warped.
+24144|If you don't change that selfish character, forget about finding love!
+24166|Fearful, timid and not frank: you have all three. As you are now, {N}, you're losing out!
+241A3|{N} isn't good at showing the real you. So start by making lots of good friends of your own sex. Don't rush, look ahead, and bit by bit you'll come to life.
+24212|{N} has a type of hand that is rare among the Japanese.
+24230|{N} has the most common type of hand among the Japanese.
+2424E|{N} has a hand with a single crease, very rare among the Japanese. It brings strong luck! They say many people with this hand are big names in politics and business.
+242BD|Your hand says that {N} tends to think about things logically.
+242E6|{N}'s money luck is the best! If you're going to buy a lottery ticket, do it now!
+2430D|There are signs that you spend money on useless things. Why not start saving?
+24342|{N}'s money luck is the worst! Even if you work, you'll be short of money. Accept it and sit still in your room!
+24380|Your hand says that {N} will spend old age living with your children.
+243A7|
+24400|It's best to widen your circle: try blind dates, or ask your friends to introduce you. Your hand says that {N} is hard-working and devoted to the one you love. So take your time and let them see your good points.
+244C0|If {N} strikes others as somehow refined, it's because you're always chasing dreams. You long for love too, but maybe you're timid, and you tend to hold back.
+24521|In front of the one you like, you lose all your courage and can't say how you feel. If so, it's better to say it in a letter. Don't be so modest: show yourself off more!
+24592|{N} is a real tomboy! You're very honest about your own feelings, but you don't seem to care much about others. Try thinking a bit more of those around you.
+245EC|It starts well, but as time goes by there are more and more fights and trouble. Better not to charge in too hard.
+2463B|{N} is very active and has a will of your own! You hate to lose, and can't stand being ordered about. But you have grit: however hard it is, you never give up halfway. You're a very serious person!
+246D0|{N} is very forward in love too. You're not patient enough to wait to be noticed. You make all the moves and, before you know it, you're married! Being forward is good, but if you go too far, it'll be hard to find a partner.
+2479E|{N} hates half measures! You hate sitting still, too. You're always on the move, looking for something new. So full of life!
+24800|Born into an ordinary family and raised in an ordinary way, you'll have an easy life with few troubles. So it also says you won't achieve anything especially big.
+2485D|You're strong-willed and selfish. If you lose to someone, you soon get cross. You don't smile much, so people tend to dislike you.
+248A5|{N} is a shrewd one who knows all the tricks! You fit in neatly with others and never lose out yourself.
+248E8|{N}'s talent is managing people. When it comes to that, nobody does it better!
+24920|Your hand says you have worries. But if you brood too much, you'll make yourself ill!
+24951|{N} is a real people person. Make the most of it: open your own shop or, if you work in a company, go into sales.
+2499F|{N} thinks fast and is quick-witted. You'd be perfect as an announcer or a presenter!
+249E1|Your hand says that {N} hates being put in a mould.
+24A05|{N} has flashes of insight and sharp senses. Choose a job that makes use of them and you're sure to succeed!
+24A3E|{N} can't sit still, so you may try your hand at all sorts of things. Even so, you have strong luck that leads to success. Relax!
+24A93|Your hand says that {N} tends to daydream about everything. Try to be realistic now and then!
+24AE2|You're steady and good at managing money. You have lots of savings, too!
+24B0B|There are signs you'll get hurt! You may cause an accident or get caught up in one. Anyway, don't rush, and live calmly.
+24B66|Your hand says that {N} is a bit timid and bad at showing your feelings. Believe in yourself and be brave!
+24C00|{N}'s hand has no line to show your health. So I can't tell you about your health. Sorry!
+24C30|{N}, I can't quite read your money luck. Sorry!
+24C4F|Is {N} out of work right now?! There's no line to show your job luck. Or is it a sign you'll get fired?
+24C88|Your hand says your money luck will rise once you have rank and power, as a company boss, say.
+24CBB|You have a strong wish to be above others and give orders. You seem to be cut out for politics!
+24D01|The god of money seems to be with {N}! You should never be short of money.
+24D32|Effort is what counts! The harder you try, the more good things will happen!
+24D58|Your hand says your money luck will peak when you marry. With help from your in-laws and family, you can live without worries!
+24DA0|Even if you do nothing, the older you get, the more money comes in!
+24DC3|You were born lucky, and that goes for money too!
+24DDF|{N} ignores the chances others offer and makes your own way. What strength! You're a bit stubborn, so you'll succeed in a job you can do alone.
+24E44|{N} is soon liked by everybody and popular wherever you go!
+24E7E|Once you decide a job is right for you, it's best to stick with it for ever, even if it's hard.
+24EBA|You're fated to change jobs a lot. But the more {N} changes, the better things get!
+24EFC|Your luck says your parents and family will help you a lot. Don't give them too much trouble!
+24F39|You have the strength to make your own way without help from anyone, even your parents. Keep on trying and one day you'll be rewarded. You have the talent to run a company!
+23C00|As you are now, your luck in old age will be terrible. But if you change your ways, your luck may change too!
+23C3B|{N}, your hand says you'll still be working at full speed even when you're old.
+23C65|{N}, it seems you're building up stress. For a change, why not take up a sport?
+23C9A|{N}, you have a bit of a rough side, but also a gift for art. It's best to bring out the good side of your character.
+23CED|{N}, your health: your stomach seems to be upset. You'd better take care!
+23D1E|{N}, you're the type who worries and frets over little things. You only live once, so live cheerfully!
+23D60|{N}, if you choose a job, it should be one that helps people! Doctor, nurse, police officer... There are lots of them.
+23DAD|Your health is a little poor. It isn't really an illness, but if something feels wrong, watch what you eat.
+23DEE|{N}, your hand has no line to show your luck in old age. So I just can't tell. Sorry!

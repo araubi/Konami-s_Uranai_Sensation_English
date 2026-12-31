@@ -1,0 +1,385 @@
+# Omikuji: OFFSET|text. Box of 3 lines of 18 letters (automatic word wrap). {N} = name.
+76A00|Your life is in bloom, like cherry blossom.
+76A20|{N}, what luck! Everything goes your way!
+76A40|Full of energy: a hit at everything!
+76A60|You shine like a summer sunflower.
+76A80|A bright future! Live well today!
+76AA0|Clear skies ahead. Keep it up!
+76AC0|Calm, like flowers by the river.
+76AE0|Be good, and good things will come.
+76B00|Easy does it. Take the long way round.
+76B20|Don't rush. Bide your time!
+76B40|Act in good faith and the way opens.
+76B60|The storm is over: time to act!
+76B80|It's now or never! Grab your chance!
+76BA0|Careful! A rosy life has its thorns.
+76BC0|The gods help those with a true heart.
+76BE0|Chilly luck, like a summer sweater in autumn.
+76C00|Work hard and make your own luck.
+76C20|A storm is coming. Do not move!
+76C40|The wind blows hard. For now, bear it!
+76C60|Tomorrow is a bright new day. Hang on!
+76C80|Bear what cannot be borne.
+76CA0|Frozen stiff. Can't move. Be patient.
+76CC0|People live. That's what life is!
+76CE0|Darkness in your heart. Mind your acts!
+76D00|It soon comes true. The greatest joy!
+76D20|All goes as {N} wishes. Even dogs stand up!
+76D40|Wish granted! Joy upon joy!
+76D60|Wish upon a star! It's sure to come true.
+76D80|Everything will go as you wish.
+76DA0|Be pure of heart and luck will follow!
+76DC0|Wish granted... well, not quite!
+76DE0|Believing in it is what counts!
+76E00|One last push and your wish comes true.
+76E20|All's well that ends well! Just wait!
+76E40|No effort, no wish heard in heaven.
+76E60|Stop fretting and do something!
+76E80|It will come true, but it takes work!
+76EA0|Don't aim too high. Know your limits!
+76EC0|Ask for nothing crazy and you'll get it.
+76EE0|Don't expect too much. Just wait!
+76F00|Dreaming is free. Dream all you like!
+76F20|It was so close, but it may slip away!
+76F40|Asking others won't help! You want too much.
+76F60|Try wishing on a shooting star.
+76F80|It may turn out the other way round.
+76FA0|No chance for now. Better give up.
+76FC0|Throw away all your hopes and dreams!
+76FE0|For now, bear it. Above all, don't move.
+77000|Right before your eyes! Didn't you see?
+77020|Someone waits for {N}. They wait for you!
+77040|Look, they're almost next to {N}!
+77060|They're right behind you! Look ♥
+77080|Coming soon! Good things come to those who nap!
+770A0|They're already here, and you don't see it!
+770C0|They're close by. Say hello! ♥
+770E0|You'll meet your old school crush: teacher!
+77100|Keep trying! Haste makes waste.
+77120|Trust they will come, and wait for them.
+77140|They won't come on a cold day.
+77160|No hurry, just wait. They'll come someday.
+77180|They'll be late. Please wait for them.
+771A0|You'll meet your true love at a friend's wedding.
+771C0|Make a move! Good news when you least expect it.
+771E0|Hey! You're waiting in the wrong place!
+77200|Use a ouija board and meet your ancestors.
+77220|They come, but you just miss each other.
+77240|Nobody shows up. What could have happened?
+77260|Drive a car and you'll meet the Reaper.
+77280|Something's in the way. No word for now!
+772A0|Nobody comes! Waaah, don't leave me!
+772C0|Crowds of people you never invited!
+772E0|They came yesterday. {N} never noticed.
+77300|Relax. It will turn up very soon!
+77320|{N} has nothing to lose. Lucky you?!
+77340|Someone will give you another just like it!
+77360|It turns up where you least expect!
+77380|Stay still. It will come to you.
+773A0|Tidy your room and it may turn up!
+773C0|Forget about it and pop! There it is.
+773E0|Not lost at all! It's lying close by.
+77400|You left it in some unlikely place!
+77420|If you don't look, you won't find it.
+77440|It's all {N}'s fault! So just give up.
+77460|It turns up once you've given up on it.
+77480|It's surprisingly near. You just don't see it!
+774A0|You've lost something without knowing. What?
+774C0|Look for it right now, or it's gone!
+774E0|Even when you forget it, it won't turn up.
+77500|Search all you like: useless, useless!
+77520|It may turn up... in pieces.
+77540|Actually, isn't it in your hand?
+77560|While looking for it, you lose something else!
+77580|Find it before you forget you lost it.
+775A0|You're standing on it right now!
+775C0|Just buy another one! No big deal.
+775E0|You don't even know it's gone! Wake up!
+77600|You find love on your trip. Bliss!!!
+77620|Lucky {N}! You'll have two honeymoons.
+77640|A meeting will change {N}. Go for it!
+77660|You find money on your trip. Thank you, God!
+77680|With money you can even tour hell!!
+776A0|Just do it! Good luck if you travel alone...
+776C0|Walk with your head up! But don't trip!
+776E0|A tasty station lunch box cheers you up.
+77700|Get out as much as you can. Good luck awaits!
+77720|Lots will happen, but it'll be a fun trip!
+77740|Best to go in twos! But it wears out your shoes.
+77760|No car trips! Unless it's on the way to heaven!
+77780|A fine day to set off! You did it!!
+777A0|A work trip brings luck. Tiring, but go on!
+777C0|No trouble in sight. Just mind the weather!
+777E0|Mind your health while you travel!
+77800|What a lovely view! But it's raining.
+77820|Rainy days ahead? Travel where it's dry.
+77840|Rain is coming! You'll need shelter!
+77860|Nice view! But who's that in your photo?
+77880|Don't overspend!! And don't lose your wallet!
+778A0|The worst trip ever?! Better not go!
+778C0|I'll say nothing. Just stay at home.
+778E0|Home is best. Say no to your friends too.
+77900|All you learn sticks. Study with no worries.
+77920|On top form! Even pop quizzes are easy!
+77940|Sharp mind, top marks! Aim for Tokyo University!
+77960|Was studying always this much fun? Hm?
+77980|{N} ♥ Please do your best! ♥
+779A0|Hang on, {N}! Dawn is near!!
+779C0|Make a clever friend and do better!
+779E0|Work hard at English and Japanese.
+77A00|Do today what you can do today!!
+77A20|Today's work makes tomorrow's you. Go!
+77A40|Don't neglect your languages! Words are life!
+77A60|A single word will decide your fate!
+77A80|How odd! Your mind is clear. Hurry, use it!
+77AA0|Now's the time for the arts to grow! Go!
+77AC0|Even a little is fine. Study every day!!
+77AE0|Nothing left but to pray... Sniff, sniff.
+77B00|Multiple choice test. Trust the dice.
+77B20|Hmm, from now on... hmm, starting now...
+77B40|Come on, {N}! Train your psychic powers!
+77B60|If it goes well, call it a windfall.
+77B80|Panic is useless! It's daily work that counts.
+77BA0|Hm? Heh heh heh... I'm a genius!
+77BC0|It's time you thought about a job.
+77BE0|Fall. Slip. Drop. Trip. Oops! Sorry.
+77C00|No quarrels at all. Your virtue at work?
+77C20|The pure of heart win just as they wish!
+77C40|Strike first and win. Make your move!
+77C60|Your wish comes true. All happily settled!
+77C80|You've won, but beware! There's always a trap.
+77CA0|Stick with it and you will win.
+77CC0|Both give way and it ends happily.
+77CE0|Even on a winning streak, know when to stop!
+77D00|Phew, that's good. All happily settled.
+77D20|Wait, and you'll see signs of a solution.
+77D40|Forget winning or losing. Be a bigger person!
+77D60|Slapped on the right cheek? Slap the left!
+77D80|The other side gives in. Thank you so much!!
+77DA0|The unexpected leads you to victory.
+77DC0|Don't try to win. It'll settle by itself.
+77DE0|Sorry, but you have lost.
+77E00|It could get nasty. Say sorry soon!
+77E20|Fighting is a waste of time!! Waste, waste!
+77E40|It's all your own fault. Eeek!
+77E60|Your selfish ways make many enemies!
+77E80|It's all over. They won't even talk to you.
+77EA0|It's a quagmire! Eeek, I'm done for!
+77EC0|No quarrels! They would be the end of {N}.
+77EE0|Beaten by poverty! No, by the world!
+77F00|Nothing to add. Love will grow in you both.
+77F20|Wine, women and song: a party every day.
+77F40|Take your pick! Beauties and hunks, all yours.
+77F60|Since the day you met, you're both in love ♥
+77F80|{N}'s big chance! Go for it!
+77FA0|A perfect match. Nothing more to say.
+77FC0|If you think it's the one, move at once!
+77FE0|Don't rely on others! Go and ask yourself.
+78000|Your next date looks promising. Heh heh ♥
+78020|You'll do something awful before your love!
+78040|Good things come last... or maybe not.
+78060|Let time pass and it just fades away.
+78080|Sometimes a secret crush is the best part.
+780A0|One god drops you, another picks you up!
+780C0|Try phoning. Maybe they'll feel the same?
+780E0|Don't let them see your bad side!
+78100|Love is just two people fooling each other.
+78120|A bad feeling... and dead right!
+78140|Hooray! Your sweetheart is a programmer!
+78160|I'll be strong alone. I hate love!
+78180|It's over! A sad love awaits {N}.
+781A0|Get through this crisis and joy awaits.
+781C0|I have not one regret in my life!
+781E0|She's gone like foam. Then he learns the truth.
+78200|A lovely baby is born. Congratulations!
+78220|A cute baby ♥ And an easy birth too!
+78240|Those hips aren't just for show. 15 min.
+78260|A prize healthy baby! Hooray!
+78280|Take care and it's easy. A lively baby.
+782A0|Glad I took up swimming! 30 min.
+782C0|Easier than you think. How nice!
+782E0|A strong baby will be born.
+78300|Born small, raised big. 45 min.
+78320|Born safely, all thanks to Mum.
+78340|Health matters. And so does the baby.
+78360|You ate a bit too much. 90 min.
+78380|A normal birth. A normal child!
+783A0|Leave the housework and mind your health.
+783C0|All are well. 60 min. An easy birth!!
+783E0|A bit of a hard birth. Hang on, Mum!
+78400|Eat well, sleep well and stay healthy.
+78420|It takes a while. 110 min.
+78440|The poor have the most children!
+78460|Take time off work and rest your mind.
+78480|Dad, how about you take a turn? 2 days.
+784A0|He doesn't look like me! Whose child is this?!
+784C0|Make sure you eat plenty of good food.
+784E0|You just got fat! What a mistake!
+78500|You'll meet the perfect partner. Ah, bliss ♥
+78520|Rich and handy! You marry into money.
+78540|You meet your ideal and tie the knot tight.
+78560|Offers keep coming. You can't decide.
+78580|Listen to your elders and all is well!
+785A0|After that, come what may!
+785C0|You'll meet a good partner. How nice!
+785E0|Out of the blue, you're engaged!
+78600|Don't rush. Win their heart!
+78620|No hurry. Look for a good partner.
+78640|Take it slow, but don't be late.
+78660|Not so fast! The next one is better quality!
+78680|A slow start, but then all goes well.
+786A0|Fate is strange. It comes when you least expect.
+786C0|It's about time! Just the right moment.
+786E0|First of all, find somebody to marry!
+78700|A fox is fooling you: a sham wedding! Beware.
+78720|It's a trap! Watch out!
+78740|It's not the face! It's the heart!!!
+78760|{N}, say yes while the offer is there.
+78780|The too-perfect wife has a mouth on her head.
+787A0|The red thread of fate is cut to pieces.
+787C0|Don't rush, don't rush! It brings trouble!
+787E0|A god is with {N}. Stay strong...
+78800|Business is booming! You can't stop laughing.
+78820|The time has come! Sell, sell, sell!
+78840|The deal will close. Be a bit pushy!
+78860|Business expands! Trade is brisk!
+78880|Be quick and you win. Plan it carefully!
+788A0|A big contract is coming. Hooray!
+788C0|Trading in goods goes rather well.
+788E0|You make a little. But don't be hasty.
+78900|{N} wins by sticking to it. Try everything!!
+78920|Talk it through slowly and all is well.
+78940|Don't leave it to others. Be careful!
+78960|Think before you act! It's never too late.
+78980|Now for the sums... Oh, this will do nicely!!
+789A0|Wait calmly and the way will open.
+789C0|Don't ask for much and things improve.
+789E0|A rival shop opens across the street.
+78A00|Wash your face and start afresh!
+78A20|Not enough talks. You need to persist too.
+78A40|A big firm is moving into your area.
+78A60|They may gain, but you gain nothing.
+78A80|Pull out now or you may lose a lot.
+78AA0|Oh, what a pity. It wasn't meant to be.
+78AC0|Look into who you're dealing with.
+78AE0|Start again from the bottom!
+78B00|You can live on your savings' interest.
+78B20|You did it! Great! Congratulations!!
+78B40|Your talent is valued. You get the job you want!
+78B60|You'll have an inside man at the phone company!
+78B80|Something good is coming soon. Keep going!!
+78BA0|You join the firm you wanted! Work hard!
+78BC0|Lucky! A big trading firm wants you!
+78BE0|A bright smile gets you a bright job!!
+78C00|Make your own way! Good luck, rookie!
+78C20|I think you'd make a good sumo wrestler.
+78C40|No haste, no hurry, nice and slow...
+78C60|The real test starts once you're hired!
+78C80|You'll take over the family business.
+78CA0|You'll get a job, but don't get too cosy.
+78CC0|An ordinary firm. Do your best there.
+78CE0|The civil service exam is already over!
+78D00|Hmm... Hmmmm... Hmmmmmm, tough one.
+78D20|No brains? Then use your muscles!!
+78D40|Go and get the forms to join the army.
+78D60|One day your luck will come round.
+78D80|For now, just work as hard as you can.
+78DA0|Relax! You've one more year at school!
+78DC0|Huh? But why? How come???
+78DE0|Wait for now and join a better company.
+78E00|If you're moving, do it now! Fresh start, good luck.
+78E20|Your next landlady will be a widow ♥
+78E40|You'll find a home with a lovely neighbour!
+78E60|Lucky! You'll find a very nice place.
+78E80|Next door in your new flat: college girls ♥
+78EA0|Somewhere sunny would be good.
+78EC0|A better place than now. A bit happier ♥
+78EE0|Opposite your new flat: an office girl ♥
+78F00|If you've money to spare, go ahead and move.
+78F20|You'll find a really nice place soon!
+78F40|Above your new flat lives an old lady.
+78F60|Better not hurry. Wait for the moment!
+78F80|Haste makes waste. Stay calm in all things.
+78FA0|Behind your new flat: a married lady ♥
+78FC0|Better get your friends to help you.
+78FE0|Greet your new neighbours politely!
+79000|Under your new flat lives... !!!
+79020|Better wait a little longer for now.
+79040|The local ladies look like a tough bunch!
+79060|Behind the thin wall: newlyweds!
+79080|No money for moving! Sniff, sniff...
+790A0|Don't move for now! Hang on for a while!
+790C0|Oh no! The landlord is a land shark!
+790E0|Better stay put for the time being.
+79100|You win a prize in a quiz show. Lucky!
+79120|Kindness comes back. Share a little.
+79140|The best money luck there is! I envy you.
+79160|You get pocket money and feel like a tycoon!
+79180|Extra money comes in! But don't overspend.
+791A0|Earn plenty and join the rich!
+791C0|You find a wallet and get a reward!
+791E0|Go shopping and get lots of change.
+79200|Save up steadily, bit by bit.
+79220|Found 100 yen! I'm so happy ♥
+79240|Save, save and save, and get rich!!
+79260|Being poor can be fun! Now and then.
+79280|You get a tip for running an errand ♥
+792A0|Search all over your room. There must be some?!
+792C0|Borrow from someone with a bad memory.
+792E0|I'm always out of money! Huh?
+79300|Stop gambling! It's running out as it is.
+79320|You can live without money.
+79340|You lose your wallet. Eeek!
+79360|Hmm, what did I buy? My money's gone!
+79380|No money, no love. Stop gambling!
+793A0|Your tax dodge is found out. Gaaah!!
+793C0|Pearls before swine: 10,000 yen for {N}!
+793E0|Money keeps flying away. Close that purse!
+79400|Your favourite food tastes delicious.
+79420|On top form again! The air tastes good!!
+79440|No illness to fear! A long life ahead!
+79460|You look the picture of health. How nice!
+79480|Health is wonderful! Keep it as it is!
+794A0|Laugh too much and your jaw will drop off.
+794C0|Full of beans again! Food tastes great!
+794E0|I like you. Please stay well ♥
+79500|{N}'s body is bursting with strength!
+79520|Illness starts in the mind. Be strong! ♥
+79540|Think of your age and don't overdo it...
+79560|It's all in the mind. Take it easy.
+79580|Healthy as ever, it seems!
+795A0|Mind yourself after a bath! You may catch cold!
+795C0|Health is wonderful. On top form again!
+795E0|Even if it's mild, take good care ♥
+79600|Quit smoking and look after your health.
+79620|Don't overwork your head.
+79640|Give up that unhealthy life today!
+79660|Mind your health and get enough sleep.
+79680|Always take good care of your health!
+796A0|It won't stand up in the morning! What won't?
+796C0|Don't drink tap water, and eat properly!!
+796E0|Beware of illness!! It could get worse.
+79700|Wherever you go, you'll be happy!!
+79720|Wind, friend. Earth, mother. Sky says all's well.
+79740|All directions are good. A royal road.
+79760|Go wherever you like! The future awaits!
+79780|Head north for luck. Go, go, go!!
+797A0|This is youth! Run towards the sunset!
+797C0|Joy awaits where the sun rises!
+797E0|The way {N} is facing is good! Don't look back!
+79800|All 8 directions are good. Go your way!
+79820|Happiness is almost here. Wait for it!
+79840|If there's no good way, there's no bad way!
+79860|Life has its joys and its clouds.
+79880|When it's raining, it's best to stay put.
+798A0|Wherever you go, it'll work out, right?
+798C0|Every way is so-so. A trip is fine too!
+798E0|A pitfall in an unlikely place! Beware!
+79900|Where am I? Who am I?
+79920|Even a dog that walks gets hit. Stay put!
+79940|Staying home now and then isn't so bad!
+79960|Ahead is bad for {N}. Walk backwards??
+79980|Blocked on all sides. Nothing to be done.
+799A0|Sometimes you need a detour! Take it easy!!
+799C0|Don't move!! Stay right there!
+799E0|No direction is good. Sit tight for today.

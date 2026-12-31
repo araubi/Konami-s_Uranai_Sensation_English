@@ -1,0 +1,56 @@
+# Palmistry, descriptions of the samples: OFFSET|text. Box of 2 lines, 22 letters wide.
+1AFE0|A line rises from life towards the index
+1AFFF|Life line rises beside the fate line
+1B00D|A line runs from life to the little finger
+1B027|Normal life line
+1B02F|There are two head lines
+1B039|Head line drops sharply at the end
+1B04F|Head line is straight and level
+1B064|A crease runs from head to little finger
+1B080|A short line rises from the head line
+1B096|Head line is broken in places
+1B0A9|There's a cross on the head line
+1B0BB|There's an island on the head line
+1B0CA|Heart line reaches the index finger
+1B0E0|Heart line is broken into pieces
+1B0F0|Under the heart line, a crease over 3 cm
+1B10B|Heart line stops before middle finger
+1B11C|Heart line forks under the middle finger
+1B13B|There's an island on the heart line
+1B150|Fine creases on the heart line
+1B161|Islands on heart line, under little finger
+1B17E|2 or 3 lines rise under little finger
+1B19F|Fate and heart join and reach the index
+1B1BE|Fate line ends below the index finger
+1B1D2|Straight fate line, forks below the heart
+1B1F3|Fate line starts beside the life line
+1B20A|Fate line curves from the mount of the Moon
+1B220|There's just one, clearly marked
+1B22C|It's broken into pieces
+1B237|Can't tell which one is the fate line
+1B24D|Fate line starts at the base of the thumb
+1B263|Fate line starts from the life line
+1B26F|Fate line runs close to the life line
+1B27C|There are many short creases
+1B28C|There are one or two long, straight ones
+1B2A3|The crease forks at the end
+1B2B8|The crease is curved
+1B2C5|The crease has an island
+1B2D2|The crease goes down
+1B2DF|The crease goes up
+1B2EC|There are no creases!
+1B2F5|Life and head lines are separate
+1B305|Life and head lines are joined
+1B316|Life, head and heart meet at one point
+1B32F|A clear line below the ring finger
+1B346|Many fine creases that cross each other
+1B35F|The crease has crosses or islands
+1B376|There are two parallel creases
+1B385|There are crosses or islands
+1B39A|There's one very clear upright crease
+1B3AA|A crease on the mount of Mars
+1B3B5|Half circle at the base of the index
+1B3CB|Half circle below the middle and ring
+1B3E5|Half circle under the middle finger
+1B3F9|A crease starts from the mount of the Moon
+1B40C|Health line with an island or a cross

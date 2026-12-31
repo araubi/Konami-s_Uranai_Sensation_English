@@ -1,0 +1,98 @@
+# Interface texts (UI printer, 8B42h). OFFSET (disk, [x] byte of the label)|text
+# '/' = next line (with the original coordinates); '@XX,YY:' sets the position in hex.
+# If it fits in the original place it is written there; if not, it goes compressed in the mapper.
+# NOTE: EDF5 is placed at run time; its two lines must be exactly 10 and 7 letters long.
+#
+# --- List of people (module 64h)
+D32A|Which number?
+D285|View the data?/Yes/@58,9A:No
+D29E|Which person's/data?
+D2B6|Delete which one?
+D2D4|Delete data?/Yes/@78,8A:No
+D26D|Yes/@D0,98:No
+D320|Yes/@60,A0:No
+D580|Yes/@DF,A8:No
+D529|@58,7A:Affinity/@96,7A:Omikuji/@CA,7A:Names/@58,8A:Horoscope/@96,8A:Palmistry
+D517|=7A5000 7A8E00 7AC200 8A5000 8A8E00
+#
+# --- Registration (module 6Fh)
+E5C4|Enter the name.
+101C4|Enter the name.
+EDF5|All right?/Yes  No
+EE14|@62,5A:When were you born?/@3A,6A:Enter/@7A,6A:Unknown/@BA,6A:Exit
+EE5F|@62,5A:Where were you born?/@3A,6A:Enter/@7A,6A:Unknown/@BA,6A:Exit
+EE91|@62,5A:Time of birth?/@3A,6A:Enter/@7A,6A:Unknown/@BA,6A:Exit
+EEC4|@62,5A:Male or female?/@3A,6A:Enter/@7A,6A:Exit
+EEF6|@62,5A:What blood type?/@3A,6A:Enter/@7A,6A:Unknown/@BA,6A:Exit
+EE3F|@38,18: /@34,28:Mon/@34,38:Day
+EE4F|@70,30:h/@90,30:m
+E6E5|Dif
+E6EA|To change it,/enter it again.
+#
+# --- Printer and output
+12299|No printer/is connected.
+17D49|No printer/is connected.
+1AD84|No printer/is connected.
+15975|Printer/is not/ready.
+1595B|Printer/is not/ready.
+17DD2|Printing on the/Handy Printer!
+1AD34|Printing on the/Handy Printer!
+158F7|Printing on the/Handy Printer!
+158DA|Printing on the/Handy Printer!
+17BFB|What to divine?
+17C0A|Choose a topic.
+17C25|Where do I/show it?/TV/Printer/Exit
+156D4|Where do I show it?/TV/@30,22:Printer/@70,22:Exit
+15705|Where do I show it?/TV/@30,72:Printer/@70,72:Exit
+1AC2F|Where to show?/TV/Printer/Exit
+1F6C|Printing,/please wait.
+1F83|Printing,/please wait.
+1F9A|Printing/cancelled.
+1FAF|Printing/cancelled.
+1FC4|Printing/finished.
+1FDA|Printing/finished.
+2351|Printing,/please wait.
+2368|Printing/cancelled.
+237D|Printing/finished.
+2751|Printing,/please wait.
+2768|Printing/cancelled.
+277D|Printing/finished.
+279A|Printing/cancelled.
+27AF|Printing/cancelled.
+27C4|Printing/finished.
+27DA|Printing/finished.
+#
+# --- Scene confirmations
+1230E|Is this OK?/Yes/@40,7A:No
+15A8E|Is this OK?/Yes/@B8,52:No
+15AAD|Is this OK?/Yes/@B8,A2:No
+17E48|Is this OK?/Yes/@40,A8:No
+1ADED|Is this OK?/Yes/@A8,AA:No
+19B6D|Yes/@D8,A2:No
+#
+# --- Palm
+19B00|Join hands,/lock fingers.
+19B16|The thumb on top is/your dominant hand.
+19B32|Dominant hand?
+19B51|@C6,72:Right/@C6,82:Left
+#
+# --- Omikuji and shrine
+AA29|♥Draw omikuji/♥Pray first,/then draw
+AC78|♥Omikuji/♥Finish
+AC07|Ring bell: {←} {→}/Clap: {↓}
+10FC0|♥Shake/♥Exit
+1108F|Stop
+#
+# --- Palm: summary table of answers (build.py turns it into a list)
+1AB1F|@16,20:1 Life/@16,30:2 Head/@16,40:3 Heart/@16,50:4 Fate/@16,60:5 Marriage/@16,70:6 Whole/@16,80:7 Other/@16,A0:♥ OK
+# --- Palm: results menu (was in vertical columns; build.py turns it into a list)
+1ABA5|@1C,0C:Money/@1C,17:Health/@1C,22:Love/@1C,2D:Luck/@1C,38:End/@1C,43:Traits/@1C,4E:Work
+#
+# --- Blood
+15639|@4A,82:Are you a match?
+# affinity balloon menus (Love, Parent and child, Work); cursors in the table of each menu
+1554D|@58,60:♥Staying liked/@58,70:♥Declaring love/@58,80:♥As a spouse/@58,90:♥Affinity/@58,A0:♥Back
+1559B|@48,12:♥Raising a child/@48,22:♥Motivating a child/@48,32:♥Parent and child/@48,42:♥Back
+155EC|@28,88:♥Win respect/@90,88:♥Scold juniors/@28,98:♥Report errors/@90,98:♥Sell yourself/@28,A8:♥Lead juniors/@90,A8:♥Back
+#
+# --- Title: written by build.py (TITLE) letter by letter with the title's own font.
